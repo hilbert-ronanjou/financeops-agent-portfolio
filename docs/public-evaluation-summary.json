@@ -1,0 +1,369 @@
+{
+  "evidence_id": "EVAL-01",
+  "classification": "PUBLIC VERIFIED",
+  "model": "qwen3.8-flash",
+  "scope": "6 frozen scenarios; 1 observation per strategy and scenario; no repeat sampling",
+  "variants": {
+    "B1": {
+      "correct": 5,
+      "scored": 6,
+      "input_tokens": 816101,
+      "output_tokens": 5892,
+      "cache_hit_tokens": 655872,
+      "estimated_cny": "0.2096788"
+    },
+    "V1": {
+      "correct": 4,
+      "scored": 6,
+      "input_tokens": 900056,
+      "output_tokens": 6121,
+      "cache_hit_tokens": 533248,
+      "estimated_cny": "0.3632979"
+    },
+    "V2": {
+      "correct": 2,
+      "scored": 6,
+      "input_tokens": 246195,
+      "output_tokens": 5051,
+      "cache_hit_tokens": 98560,
+      "estimated_cny": "0.1416017"
+    }
+  },
+  "runs": [
+    {
+      "scenario": "HOLDOUT-01",
+      "variant": "B1",
+      "score": 8.33,
+      "fully_correct": false,
+      "business_correct": false,
+      "termination": "MODEL_STOP_INCOMPLETE",
+      "input_tokens": 9390,
+      "output_tokens": 362,
+      "cache_hit_tokens": 4096,
+      "requests": 5,
+      "tool_calls": 4,
+      "estimated_cny": "0.0056222",
+      "failure_types": [
+        "AMOUNT_OR_LINK",
+        "BUSINESS_STATE",
+        "EVIDENCE",
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-01",
+      "variant": "V1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 31172,
+      "output_tokens": 439,
+      "cache_hit_tokens": 15360,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0153709",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-01",
+      "variant": "V2",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 30562,
+      "output_tokens": 1045,
+      "cache_hit_tokens": 13056,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0181319",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-09",
+      "variant": "B1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 29370,
+      "output_tokens": 1146,
+      "cache_hit_tokens": 17408,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0144046",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-09",
+      "variant": "V1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 32450,
+      "output_tokens": 1052,
+      "cache_hit_tokens": 17408,
+      "requests": 10,
+      "tool_calls": 9,
+      "estimated_cny": "0.0166148",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-09",
+      "variant": "V2",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 36436,
+      "output_tokens": 711,
+      "cache_hit_tokens": 14336,
+      "requests": 13,
+      "tool_calls": 12,
+      "estimated_cny": "0.0210333",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-12",
+      "variant": "B1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "EVIDENCE_INCOMPLETE",
+      "input_tokens": 23386,
+      "output_tokens": 439,
+      "cache_hit_tokens": 13312,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0105757",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-12",
+      "variant": "V1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "EVIDENCE_INCOMPLETE",
+      "input_tokens": 31212,
+      "output_tokens": 815,
+      "cache_hit_tokens": 17920,
+      "requests": 12,
+      "tool_calls": 11,
+      "estimated_cny": "0.0146261",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-12",
+      "variant": "V2",
+      "score": 91.67,
+      "fully_correct": false,
+      "business_correct": true,
+      "termination": "MODEL_TOOL_PROTOCOL_ERROR",
+      "input_tokens": 36591,
+      "output_tokens": 699,
+      "cache_hit_tokens": 17152,
+      "requests": 16,
+      "tool_calls": 15,
+      "estimated_cny": "0.0191537",
+      "failure_types": [
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-11",
+      "variant": "B1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "EVIDENCE_INCOMPLETE",
+      "input_tokens": 28193,
+      "output_tokens": 439,
+      "cache_hit_tokens": 15360,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0129877",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-11",
+      "variant": "V1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "EVIDENCE_INCOMPLETE",
+      "input_tokens": 31813,
+      "output_tokens": 439,
+      "cache_hit_tokens": 20480,
+      "requests": 11,
+      "tool_calls": 10,
+      "estimated_cny": "0.0122997",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-11",
+      "variant": "V2",
+      "score": 91.67,
+      "fully_correct": false,
+      "business_correct": true,
+      "termination": "NO_PROGRESS",
+      "input_tokens": 35150,
+      "output_tokens": 693,
+      "cache_hit_tokens": 14080,
+      "requests": 13,
+      "tool_calls": 13,
+      "estimated_cny": "0.0201351",
+      "failure_types": [
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-13",
+      "variant": "B1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "INVESTIGATION_COMPLETE",
+      "input_tokens": 149159,
+      "output_tokens": 1303,
+      "cache_hit_tokens": 111104,
+      "requests": 31,
+      "tool_calls": 30,
+      "estimated_cny": "0.0450725",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-13",
+      "variant": "V1",
+      "score": 96.88,
+      "fully_correct": false,
+      "business_correct": true,
+      "termination": "MODEL_STOP_INCOMPLETE",
+      "input_tokens": 216709,
+      "output_tokens": 1494,
+      "cache_hit_tokens": 131328,
+      "requests": 32,
+      "tool_calls": 31,
+      "estimated_cny": "0.0854714",
+      "failure_types": [
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-13",
+      "variant": "V2",
+      "score": 34.38,
+      "fully_correct": false,
+      "business_correct": false,
+      "termination": "NO_PROGRESS",
+      "input_tokens": 37504,
+      "output_tokens": 604,
+      "cache_hit_tokens": 16384,
+      "requests": 14,
+      "tool_calls": 14,
+      "estimated_cny": "0.0201652",
+      "failure_types": [
+        "AMOUNT_OR_LINK",
+        "BUSINESS_STATE",
+        "EVIDENCE",
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-14",
+      "variant": "B1",
+      "score": 100.0,
+      "fully_correct": true,
+      "business_correct": true,
+      "termination": "MODEL_STOP_INCOMPLETE",
+      "input_tokens": 576603,
+      "output_tokens": 2203,
+      "cache_hit_tokens": 494592,
+      "requests": 52,
+      "tool_calls": 51,
+      "estimated_cny": "0.1210161",
+      "failure_types": []
+    },
+    {
+      "scenario": "HOLDOUT-14",
+      "variant": "V1",
+      "score": 98.39,
+      "fully_correct": false,
+      "business_correct": true,
+      "termination": "NO_PROGRESS",
+      "input_tokens": 556700,
+      "output_tokens": 1882,
+      "cache_hit_tokens": 330752,
+      "requests": 44,
+      "tool_calls": 44,
+      "estimated_cny": "0.218915",
+      "failure_types": [
+        "TERMINATION"
+      ]
+    },
+    {
+      "scenario": "HOLDOUT-14",
+      "variant": "V2",
+      "score": 35.48,
+      "fully_correct": false,
+      "business_correct": false,
+      "termination": "MODEL_STOP_INCOMPLETE",
+      "input_tokens": 69952,
+      "output_tokens": 1299,
+      "cache_hit_tokens": 23552,
+      "requests": 18,
+      "tool_calls": 17,
+      "estimated_cny": "0.0429825",
+      "failure_types": [
+        "AMOUNT_OR_LINK",
+        "BUSINESS_STATE",
+        "EVIDENCE"
+      ]
+    }
+  ],
+  "costs": {
+    "all": {
+      "requests": 328,
+      "input_tokens": 1963604,
+      "output_tokens": 17121,
+      "cache_hit_tokens": 1287680,
+      "total_tokens": 1980725,
+      "estimated_cny": "0.7157339",
+      "no_discount_cny": "1.6171099"
+    },
+    "formal": {
+      "requests": 326,
+      "input_tokens": 1962352,
+      "output_tokens": 17064,
+      "cache_hit_tokens": 1287680,
+      "total_tokens": 1979416,
+      "estimated_cny": "0.7145784",
+      "no_discount_cny": "1.6159544"
+    },
+    "preflight": {
+      "requests": 2,
+      "input_tokens": 1252,
+      "output_tokens": 57,
+      "cache_hit_tokens": 0,
+      "total_tokens": 1309,
+      "estimated_cny": "0.0011555",
+      "no_discount_cny": "0.0011555"
+    },
+    "pending_cny": "0",
+    "cloud_reconciliation": "PENDING",
+    "cloud_actual_cny": null,
+    "cloud_budget_remaining_cny": null
+  },
+  "input_delta_v1_minus_v2": {
+    "HOLDOUT-01": 610,
+    "HOLDOUT-09": -3986,
+    "HOLDOUT-12": -5379,
+    "HOLDOUT-11": -3337,
+    "HOLDOUT-13": 179205,
+    "HOLDOUT-14": 486748
+  },
+  "input_reduction_pct": "72.65",
+  "theoretical_cost_reduction_pct": "61.02"
+}

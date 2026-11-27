@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="276" viewBox="0 0 720 276" role="img" aria-labelledby="title desc">
+<title id="title">E0 与 E5 三个共同成功真实配对</title>
+<desc id="desc">F01、F06、F07，E0 为基准。E5 输入 Token 少 73.29 百分比、端到端累计耗时少 64.45 百分比、无折扣理论费用少 73.18 百分比。</desc>
+<rect width="720" height="276" rx="12" fill="#f1f5f9"/>
+<text x="25" y="32" font-size="19" font-family="sans-serif" fill="#172554">F01 · F06 · F07 / 双方均为 100 分</text>
+<text x="25" y="61" font-size="14" font-family="sans-serif" fill="#334155">蓝色为 E5，灰色为 E0 基准，分指标独立归一化</text>
+<text x="25" y="100" font-size="15" font-family="sans-serif" fill="#172554">输入 Token</text>
+<rect x="176" y="84" width="344" height="23" rx="4" fill="#cbd5e1"/>
+<rect x="176" y="84" width="91.9" height="23" rx="4" fill="#1e40af"/>
+<text x="538" y="101" font-size="15" font-family="sans-serif" fill="#172554">−73.29%</text>
+<text x="25" y="153" font-size="15" font-family="sans-serif" fill="#172554">端到端累计耗时</text>
+<rect x="176" y="137" width="344" height="23" rx="4" fill="#cbd5e1"/>
+<rect x="176" y="137" width="122.3" height="23" rx="4" fill="#1e40af"/>
+<text x="538" y="154" font-size="15" font-family="sans-serif" fill="#172554">−64.45%</text>
+<text x="25" y="206" font-size="15" font-family="sans-serif" fill="#172554">无折扣理论费用</text>
+<rect x="176" y="190" width="344" height="23" rx="4" fill="#cbd5e1"/>
+<rect x="176" y="190" width="92.3" height="23" rx="4" fill="#1e40af"/>
+<text x="538" y="207" font-size="15" font-family="sans-serif" fill="#172554">−73.18%</text>
+<text x="25" y="248" font-size="14" font-family="sans-serif" fill="#334155">三对真实观测 / 理论费用按归档费率复算 / 现金实付待核销</text>
+</svg>

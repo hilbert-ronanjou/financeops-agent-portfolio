@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 730" role="img" aria-labelledby="title desc">
+<title id="title">FinanceOps Agent · real model evaluation</title>
+<desc id="desc">Complete outcomes, score matrix, and input tokens by scenario.</desc>
+<rect width="1100" height="730" fill="#f3f6fb"/>
+<text x="32" y="43" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="700">FinanceOps Agent / Real evaluation</text>
+<text x="33" y="69" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400">qwen3.8-flash · 6 frozen scenarios × 3 strategies · 326 formal calls · failures included</text>
+<rect x="32" y="91" width="334" height="94" fill="#ffffff" rx="10"/>
+<text x="48" y="120" fill="#5769a4" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">B1</text>
+<text x="94" y="148" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">5 / 6</text>
+<text x="204" y="146" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">fully correct</text>
+<rect x="383" y="91" width="334" height="94" fill="#ffffff" rx="10"/>
+<text x="399" y="120" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">V1</text>
+<text x="445" y="148" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">4 / 6</text>
+<text x="555" y="146" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">fully correct</text>
+<rect x="734" y="91" width="334" height="94" fill="#ffffff" rx="10"/>
+<text x="750" y="120" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">V2</text>
+<text x="796" y="148" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">2 / 6</text>
+<text x="906" y="146" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">fully correct</text>
+<rect x="32" y="204" width="462" height="360" fill="#ffffff" rx="10"/>
+<rect x="512" y="204" width="556" height="360" fill="#ffffff" rx="10"/>
+<text x="51" y="238" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">Archived score / 100</text>
+<text x="532" y="238" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700">Provider input tokens / scenario</text>
+<text x="532" y="263" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400">Linear scale · cache hits included in input</text>
+<text x="206" y="276" fill="#5769a4" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">B1</text>
+<text x="290" y="276" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">V1</text>
+<text x="374" y="276" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">V2</text>
+<text x="52" y="314" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-01</text>
+<text x="532" y="314" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">01</text>
+<rect x="188" y="295" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="199" y="315" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">8.33</text>
+<rect x="272" y="295" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="283" y="315" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="356" y="295" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="367" y="315" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="566" y="293" width="18.25" height="10" fill="#047a73" rx="3"/>
+<text x="591.2541261002335" y="302" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">31,172</text>
+<rect x="566" y="308" width="17.9" height="10" fill="#aa550a" rx="3"/>
+<text x="590.8969139572481" y="317" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">30,562</text>
+<text x="52" y="357" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-09</text>
+<text x="532" y="357" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">09</text>
+<rect x="188" y="338" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="199" y="358" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="272" y="338" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="283" y="358" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="356" y="338" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="367" y="358" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="566" y="336" width="19.0" height="10" fill="#047a73" rx="3"/>
+<text x="592.0025148194719" y="345" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">32,450</text>
+<rect x="566" y="351" width="21.34" height="10" fill="#aa550a" rx="3"/>
+<text x="594.3366912160949" y="360" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">36,436</text>
+<text x="52" y="400" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-12</text>
+<text x="532" y="400" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">12</text>
+<rect x="188" y="381" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="199" y="401" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="272" y="381" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="283" y="401" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="356" y="381" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="367" y="401" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">91.67</text>
+<rect x="566" y="379" width="18.28" height="10" fill="#047a73" rx="3"/>
+<text x="591.2775498473145" y="388" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">31,212</text>
+<rect x="566" y="394" width="21.43" height="10" fill="#aa550a" rx="3"/>
+<text x="594.4274582360338" y="403" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">36,591</text>
+<text x="52" y="443" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-11</text>
+<text x="532" y="443" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">11</text>
+<rect x="188" y="424" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="199" y="444" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="272" y="424" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="283" y="444" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="356" y="424" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="367" y="444" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">91.67</text>
+<rect x="566" y="422" width="18.63" height="10" fill="#047a73" rx="3"/>
+<text x="591.6294916472068" y="431" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">31,813</text>
+<rect x="566" y="437" width="20.58" height="10" fill="#aa550a" rx="3"/>
+<text x="593.5836177474403" y="446" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">35,150</text>
+<text x="52" y="486" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-13</text>
+<text x="532" y="486" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">13</text>
+<rect x="188" y="467" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="199" y="487" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="272" y="467" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="283" y="487" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">96.88</text>
+<rect x="356" y="467" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="367" y="487" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">34.38</text>
+<rect x="566" y="465" width="126.9" height="10" fill="#047a73" rx="3"/>
+<text x="699.9034201544818" y="474" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">216,709</text>
+<rect x="566" y="480" width="21.96" height="10" fill="#aa550a" rx="3"/>
+<text x="594.9621052631579" y="489" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">37,504</text>
+<text x="52" y="529" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">HOLDOUT-14</text>
+<text x="532" y="529" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">14</text>
+<rect x="188" y="510" width="73" height="29" fill="#e1f3ef" rx="5"/>
+<text x="199" y="530" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">100</text>
+<rect x="272" y="510" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="283" y="530" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">98.39</text>
+<rect x="356" y="510" width="73" height="29" fill="#fbead7" rx="5"/>
+<text x="367" y="530" fill="#23314b" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">35.48</text>
+<rect x="566" y="508" width="326.0" height="10" fill="#047a73" rx="3"/>
+<text x="899.0" y="517" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">556,700</text>
+<rect x="566" y="523" width="40.96" height="10" fill="#aa550a" rx="3"/>
+<text x="613.9634488952757" y="532" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400">69,952</text>
+<text x="533" y="554" fill="#047a73" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">V1  ■</text>
+<text x="600" y="554" fill="#aa550a" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">V2  ■</text>
+<rect x="32" y="583" width="1036" height="116" fill="#1a2b43" rx="10"/>
+<text x="51" y="613" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">V1 → V2   900,056 → 246,195 input tokens   /   -72.65% in this matrix</text>
+<text x="51" y="642" fill="#d5e5f8" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400">Scenarios 13 and 14 dominate the gap. In the other four, V2 used 12,092 more input tokens.</text>
+<text x="51" y="670" fill="#d5e5f8" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400">Project cost V1 ¥0.3632979 · V2 ¥0.1416017  |  Excludes 2 preflight calls  |  Supplier bill pending</text>
+</svg>
